@@ -1,0 +1,6 @@
+Login Passed
+Payment Failed
+Cart Passed
+Search Failed
+Logout Passed
+Registration Skipped

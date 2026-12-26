@@ -1,0 +1,4 @@
+Passed:3
+Failed:2
+Skipped:1
+Pass Percentage:60.00%
