@@ -1,8 +1,12 @@
+from pathlib import Path
+
+base_dir = Path(__file__).resolve().parent
+
 passed = 0
 failed = 0
 skipped = 0
 try:
- with open("results.txt","r") as file:
+ with open(base_dir /"results.txt","r") as file:
     for line in file:
         if "Passed" in line:
             passed += 1
@@ -17,7 +21,7 @@ try:
         pass_percentage = ("N/A")
 
 
-    with open("summary.txt","w") as file:
+    with open(base_dir /"summary.txt","w") as file:
         file.write(f"Passed:{passed}\n")
         file.write(f"Failed:{failed}\n")
         file.write(f"Skipped:{skipped}\n")
